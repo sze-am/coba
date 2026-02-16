@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Portal Akademik Nahwu",
+  "description": "A sophisticated academic portal for Arabic syntax studies featuring a secure, AI-enhanced discussion room.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
